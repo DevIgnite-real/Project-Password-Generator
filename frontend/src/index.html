@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <title>Password Generator</title>
+</head>
+<body>
+
+    <main>
+        <div id="main-container-wrapper">
+            <div>
+                <h1 id="main-title">Generate a
+                    <span id="image-span">
+                        <img id="shield-image"
+                        src="images/shield.png" alt="green shield image with a white checkmark in the center">
+                    </span>
+                    <span id="sub-title">random password</span>
+                </h1>
+                <p id="ptag-info">
+                    Never use an insecure password again.
+                </p>
+            
+                <button onclick="generatePasswords()"
+                id="btn-generate-password">
+                    Generate passwords
+                </button>
+            </div>
+            
+            <hr>
+            
+            <div id="password-box-container-wrapper">
+                <div id="password-box-one" class="password-boxes">
+                
+                </div>
+                
+                <div id="password-box-two" class="password-boxes">
+                
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
